@@ -1,0 +1,10 @@
+{
+  "dependencies": {
+    "nodemon": "^3.1.7"
+  },
+  "scripts": {
+    "start": "http-server ./",
+    "min-style": "minify css/style.css > css/style-v1.1.0.min.css",
+    "min-script": "minify js/index.js > js/index-v1.1.0.min.js"
+  }
+}

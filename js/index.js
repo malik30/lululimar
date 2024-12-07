@@ -115,6 +115,11 @@
           } else {
             jQuery(".navbar").removeClass("floating slide-down");
           }
+          if (pos >= 60) {
+            jQuery(".sticky").addClass("in");
+          } else {
+            jQuery(".sticky").removeClass("in");
+          }
         });
       } else {
         //Fixed menu
@@ -139,11 +144,13 @@
 
       //Navigation
       jQuery(document).ready(function () {
+        let offset = 65;
+        if (jQuery(window).width() < 768) offset = 55;
         jQuery(".navbar-nav").onePageNav({
           currentClass: "active",
           changeHash: false,
           scrollSpeed: Lululimar_Options.scrollSpeed,
-          scrollOffset: 65,
+          scrollOffset: offset,
           scrollThreshold: 0.5,
           filter: "li a[href^=\\#]",
           begin: function () {
